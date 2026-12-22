@@ -5,7 +5,7 @@
 I build Discord bots in Python: moderation tools, economy games and server utilities.<br/>
 My latest one uses an AI model that runs locally instead of in the cloud.
 
-<a href="https://www.twitch.tv/blueball_pl"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" /></a>
+<a href="https://www.twitch.tv/bluebal1"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" /></a>
 <a href="https://www.youtube.com/channel/UCpFOQN8EiK8DZ2fm7IvX_XA"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 <a href="https://www.tiktok.com/@blueballpl"><img src="https://img.shields.io/badge/TikTok-25292E?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
 
