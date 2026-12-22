@@ -6,7 +6,7 @@ I build Discord bots in Python: moderation tools, economy games and server utili
 My latest one uses an AI model that runs locally instead of in the cloud.
 
 <a href="https://www.twitch.tv/bluebal1"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" /></a>
-<a href="https://www.youtube.com/channel/UCpFOQN8EiK8DZ2fm7IvX_XA"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+<a href="https://www.youtube.com/@blueballpl"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 <a href="https://www.tiktok.com/@blueballpl"><img src="https://img.shields.io/badge/TikTok-25292E?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
 
 </div>
@@ -17,7 +17,7 @@ My latest one uses an AI model that runs locally instead of in the cloud.
 <tr>
 <td width="50%" valign="top">
 
-<img src="assets/moderator-bot.svg" alt="Discord Moderator Bot" width="100%" />
+<img src="moderator-bot.svg" alt="Discord Moderator Bot" width="100%" />
 
 Checks messages, images, GIFs and videos against the server's own rules and reports anything suspicious. It never deletes or punishes: a human moderator always decides. The AI runs locally and fits on an 8 GB graphics card.
 
@@ -26,7 +26,7 @@ Checks messages, images, GIFs and videos against the server's own rules and repo
 </td>
 <td width="50%" valign="top">
 
-<img src="assets/film-studio-bot.svg" alt="Film Studio Bot" width="100%" />
+<img src="film-studio-bot.svg" alt="Film Studio Bot" width="100%" />
 
 A film studio game inside Discord. Players buy equipment, hire each other as actors, then release their films on streaming platforms to earn money and fans.
 
@@ -42,19 +42,19 @@ A film studio game inside Discord. Players buy equipment, hire each other as act
 
 <div align="center">
 
-<img src="assets/tools/python.svg" alt="Python" title="Python" height="72" />&nbsp;
-<img src="assets/tools/discord.svg" alt="discord.py" title="discord.py" height="72" />&nbsp;
-<img src="assets/tools/flask.svg" alt="Flask" title="Flask" height="72" />&nbsp;
-<img src="assets/tools/sqlite.svg" alt="SQLite" title="SQLite" height="72" />&nbsp;
-<img src="assets/tools/mongodb.svg" alt="MongoDB" title="MongoDB" height="72" />&nbsp;
-<img src="assets/tools/docker.svg" alt="Docker" title="Docker" height="72" />
+<img src="python.svg" alt="Python" title="Python" height="72" />&nbsp;
+<img src="discord.svg" alt="discord.py" title="discord.py" height="72" />&nbsp;
+<img src="flask.svg" alt="Flask" title="Flask" height="72" />&nbsp;
+<img src="sqlite.svg" alt="SQLite" title="SQLite" height="72" />&nbsp;
+<img src="mongodb.svg" alt="MongoDB" title="MongoDB" height="72" />&nbsp;
+<img src="docker.svg" alt="Docker" title="Docker" height="72" />
 
-<img src="assets/tools/html5.svg" alt="HTML5" title="HTML5" height="72" />&nbsp;
-<img src="assets/tools/css3.svg" alt="CSS3" title="CSS3" height="72" />&nbsp;
-<img src="assets/tools/unity.svg" alt="Unity" title="Unity" height="72" />&nbsp;
-<img src="assets/tools/linux.png" alt="Linux" title="Linux" height="72" />&nbsp;
-<img src="assets/tools/git.svg" alt="Git" title="Git" height="72" />&nbsp;
-<img src="assets/tools/gitlab.svg" alt="GitLab" title="GitLab" height="72" />
+<img src="html5.svg" alt="HTML5" title="HTML5" height="72" />&nbsp;
+<img src="css3.svg" alt="CSS3" title="CSS3" height="72" />&nbsp;
+<img src="unity.svg" alt="Unity" title="Unity" height="72" />&nbsp;
+<img src="linux.png" alt="Linux" title="Linux" height="72" />&nbsp;
+<img src="git.svg" alt="Git" title="Git" height="72" />&nbsp;
+<img src="gitlab.svg" alt="GitLab" title="GitLab" height="72" />
 
 </div>
 
